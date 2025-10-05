@@ -71,6 +71,7 @@ Repository structure
 - README.md — this file
   
 AI usage disclosure
+
 AI tools were used only to accelerate repetitive and mechanical tasks such as scaffolding application structure, generating alternative phrasing for documentation, and creating reusable visualization templates. All scientific work (modeling, feature engineering, evaluation, interpretation) and final code reviews were performed and validated by the team. This disclosure is included to comply with NASA Space Apps guidelines.
 
 License and citation
